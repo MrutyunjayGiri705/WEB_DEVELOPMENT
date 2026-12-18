@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Console-Based Student Management System
 
 **Python Full Stack Development Internship – Task 1**
@@ -97,3 +98,6 @@ _Add screenshots here: main menu, add student, student table, search, validation
 ## Author
 
 _Your name – Sumerix Global Python Full Stack Internship_
+=======
+# WEB_DEVELOPMENT
+>>>>>>> 4b05fbc4039b038758cdad1f2a858183eeb9c7ca
