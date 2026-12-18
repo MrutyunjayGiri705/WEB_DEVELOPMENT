@@ -1,0 +1,5 @@
+# The application uses only the Python standard library (Python 3.10+; developed for 3.13).
+# Optional developer tools:
+# pytest>=8.0
+# black>=24.0
+# flake8>=7.0

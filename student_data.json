@@ -1,0 +1,18 @@
+[
+    {
+        "student_id": "S001",
+        "name": "Giri",
+        "age": 20,
+        "email": "m@gmail.com",
+        "course": "CSE",
+        "marks": 98.0
+    },
+    {
+        "student_id": "S002",
+        "name": "Ramakanta Giri",
+        "age": 25,
+        "email": "g@gmail.com",
+        "course": "CST",
+        "marks": 99.0
+    }
+]
